@@ -19,12 +19,6 @@ if (!defined('APP_DEBUG')) {
 $DB_HOST = '127.0.0.1';
 $DB_NAME = 'news_site';
 $DB_USER = 'root';
-//$DB_PASS = 'mysql#9890'; // set your mysql password //mysql#9890
-//$DB_PASS = 'mysql#9890'; // set your mysql password //mysql#9890
-//$DB_USER = 'root';  // set your mysql password //mysql#9890
-//$DB_PASS = 'mysql#9890';
-//$DB_PASS = 'mysql#9890'; // set your mysql password //mysql#9890
-//$DB_USER = 'root';  // set your mysql password //mysql#9890
 $DB_PASS = 'admin';
 
 // --- quick sanity check for PDO MySQL driver ---
@@ -62,26 +56,5 @@ try {
     exit;
 }
 
-// MAIL settings (put after DB credentials)
-$MAIL_FROM = 'writingthought226@gmail.com';
-$MAIL_FROM_NAME = 'Power Politics Admin';
-$OTP_SUBJECT = 'Your Power Politics login code';
-$OTP_EXPIRY_MINUTES = 10;       // OTP validity (minutes)
-$OTP_MAX_PER_WINDOW = 3;       // max OTP requests in window
-$OTP_WINDOW_MINUTES = 10;      // sliding window for request rate limit
 
-// config.php
-$SMTP_HOST = 'smtp.gmail.com';
-$SMTP_PORT = 587;
-$SMTP_SECURE = 'tls'; // or 'ssl'
-$SMTP_USER = 'writingthoughts226@gmail.com';    // your SMTP username
-$SMTP_PASS = 'inahItxmitcmvlxg'; // your SMTP password
-$MAIL_FROM = 'writingthoughts226@gmail.com';    // default sender email
-$MAIL_FROM_NAME = 'Power Politics Admin'; // default sender name
-
-
-// Contact settings (add to news-api/config.php)
-$CONTACT_RECEIVER = $CONTACT_RECEIVER ?? ($MAIL_FROM ?? 'writingthoughts226@gmail.com'); // where messages are sent
-$CONTACT_RECEIVER_NAME = $CONTACT_RECEIVER_NAME ?? 'Admin mail';
-$CONTACT_MAX_PER_HOUR = $CONTACT_MAX_PER_HOUR ?? 5; // simple rate limit per session/IP
 
